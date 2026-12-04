@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-04",
+  "edition": "evening",
+  "generated_at": "2026-12-04T06:57:53.444645+00:00",
+  "model": "claude-haiku-4-5-20251001",
+  "articles": [
+    {
+      "source": "SeekingAlpha",
+      "title": "Graphite Race Beyond China Exposes Anode Processing Gap",
+      "link": "https://seekingalpha.com/article/4974729-graphite-race-beyond-china-exposes-anode-processing-gap?source=feed_all_articles",
+      "summary": "",
+      "published": "Fri, 04 Dec 2026 01:50:00 -0500"
+    },
+    {
+      "source": "MITTechReview",
+      "title": "Building the next cognitive network",
+      "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable\u2014perfect for mathematical logic, spreadsheets, and database management. But today\u2019s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.&#8230;",
+      "published": "Tue, 01 Dec 2026 15:00:00 +0000"
+    },
+    {
+      "source": "SeekingAlpha",
+      "title": "SentinelOne, Inc. 2027 Q3 - Results - Earnings Call Presentation",
+      "link": "https://seekingalpha.com/article/4974730-sentinelone-inc-2027-q3-results-earnings-call-presentation?source=feed_all_articles",
+      "summary": "",
+      "published": "Fri, 04 Dec 2026 01:44:47 -0500"
+    },
+    {
+      "source": "MITTechReview",
+      "title": "The Download: AI\u2019s impacts on cryptography and medicine",
+      "link": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Anthropic\u2019s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum&#8230;",
+      "published": "Tue, 01 Dec 2026 13:10:00 +0000"
+    },
+    {
+      "source": "SeekingAlpha",
+      "title": "Brown Advisory Global Leaders Strategy Q3 2026 Commentary",
+      "link": "https://seekingalpha.com/article/4974726-brown-advisory-global-leaders-strategy-q3-2026-commentary?source=feed_all_articles",
+      "summary": "",
+      "published": "Fri, 04 Dec 2026 01:40:00 -0500"
+    },
+    {
+      "source": "MITTechReview",
+      "title": "Securing the enterprise with AI detection and response",
+      "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed&#8230;",
+      "published": "Tue, 01 Dec 2026 13:00:00 +0000"
+    },
+    {
+      "source": "SeekingAlpha",
+      "title": "Black Friday Vs. Cyber Monday: Did It Pay To Wait?",
+      "link": "https://seekingalpha.com/article/4974723-black-friday-vs-cyber-monday-did-it-pay-to-wait?source=feed_all_articles",
+      "summary": "",
+      "published": "Fri, 04 Dec 2026 01:35:00 -0500"
+    },
+    {
+      "source": "MITTechReview",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As&#8230;",
+      "published": "Tue, 01 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "source": "SeekingAlpha",
+      "title": "Unusual Machines, Inc. (UMAC) Analyst/Investor Day - Slideshow",
+      "link": "https://seekingalpha.com/article/4974725-unusual-machines-inc-umac-analyst-investor-day-slideshow?source=feed_all_articles",
+      "summary": "",
+      "published": "Fri, 04 Dec 2026 01:33:58 -0500"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "published": "Thu, 03 Dec 2026 22:22:38 +0000"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+      "link": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+      "summary": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.",
+      "published": "Thu, 03 Dec 2026 22:10:01 +0000"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Tesla and SpaceX aren\u2019t merging yet: \u2018We cannot guarantee that we will\u2019",
+      "link": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+      "summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.",
+      "published": "Thu, 03 Dec 2026 21:58:21 +0000"
+    }
+  ]
+}
