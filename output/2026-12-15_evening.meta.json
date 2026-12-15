@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-15",
+  "edition": "evening",
+  "generated_at": "2026-12-15T06:10:17.255608+00:00",
+  "model": "claude-haiku-4-5-20251001",
+  "articles": [
+    {
+      "source": "SeekingAlpha",
+      "title": "Sell TSMC: Shareholder Returns Devoured By Never-Ending Capex",
+      "link": "https://seekingalpha.com/article/4977849-sell-tsmc-shareholder-returns-devoured-by-never-ending-capex?source=feed_all_articles",
+      "summary": "",
+      "published": "Tue, 15 Dec 2026 01:06:07 -0500"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Oracle thumbs its nose at AI bears, says it\u2019s \u2018fully funded\u2019 through 2030 for its AI build out",
+      "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "published": "Tue, 15 Dec 2026 00:46:47 +0000"
+    },
+    {
+      "source": "MITTechReview",
+      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+      "link": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wave of startups is&#8230;",
+      "published": "Mon, 14 Dec 2026 13:10:00 +0000"
+    },
+    {
+      "source": "SeekingAlpha",
+      "title": "Magnite: Strong CTV Growth With Free Upside From Google Remedies And OpenAI",
+      "link": "https://seekingalpha.com/article/4977847-magnite-strong-ctv-growth-with-free-upside-from-google-remedies-and-openai?source=feed_all_articles",
+      "summary": "",
+      "published": "Tue, 15 Dec 2026 00:57:11 -0500"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
+      "published": "Mon, 14 Dec 2026 20:41:52 +0000"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "OpenAI\u2019s Skydive offers high-speed voice-controlled computer use",
+      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "published": "Mon, 14 Dec 2026 19:38:11 +0000"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Apple says Siri Recap and Live Rewind won\u2019t ship with its latest software update",
+      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "summary": "Apple says it\u2019s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "published": "Mon, 14 Dec 2026 19:32:28 +0000"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "link": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+      "summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+      "published": "Mon, 14 Dec 2026 19:20:57 +0000"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+      "link": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+      "summary": "Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.",
+      "published": "Mon, 14 Dec 2026 19:13:47 +0000"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Disney+ will soon include TikTok videos from fans and creators",
+      "link": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
+      "summary": "The partnership kicks off with fan videos about \"Avengers: Doomsday.\" Select creators will also be invited to Disney\u2019s Creator Ambassador Program.",
+      "published": "Mon, 14 Dec 2026 18:17:53 +0000"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+      "link": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+      "summary": "Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive, and other services.",
+      "published": "Mon, 14 Dec 2026 17:49:03 +0000"
+    }
+  ]
+}
