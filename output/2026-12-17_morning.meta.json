@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-17",
+  "edition": "morning",
+  "generated_at": "2026-12-17T02:04:14.176630+00:00",
+  "model": "claude-haiku-4-5-20251001",
+  "articles": [
+    {
+      "source": "TechCrunch",
+      "title": "Apple\u2019s Vision Pro \u201cfeels like a dead product\u201d to its own retail staff",
+      "link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+      "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+      "published": "Thu, 17 Dec 2026 01:25:21 +0000"
+    },
+    {
+      "source": "MITTechReview",
+      "title": "The Download: The internet\u2019s bot takeover and introducing AI @ Work",
+      "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because&#8230;",
+      "published": "Wed, 16 Dec 2026 14:10:00 +0000"
+    },
+    {
+      "source": "SeekingAlpha",
+      "title": "December's 5 Dividend Growth Stocks With Yields Up To 7.41%",
+      "link": "https://seekingalpha.com/article/4978463-decembers-5-dividend-growth-stocks-with-yields-up-to-7-41-percent?source=feed_all_articles",
+      "summary": "",
+      "published": "Wed, 16 Dec 2026 20:48:47 -0500"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies\u2019 ability to police their own AI safety practices.",
+      "published": "Thu, 17 Dec 2026 00:21:58 +0000"
+    },
+    {
+      "source": "MITTechReview",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping&#8230;",
+      "published": "Wed, 16 Dec 2026 13:30:00 +0000"
+    },
+    {
+      "source": "SeekingAlpha",
+      "title": "Capricorn Energy PLC (CRNCY) Genel Energy plc, - M&A Call - Slideshow",
+      "link": "https://seekingalpha.com/article/4978472-capricorn-energy-plc-crncy-genel-energy-plc-m-and-a-call-slideshow?source=feed_all_articles",
+      "summary": "",
+      "published": "Wed, 16 Dec 2026 20:33:53 -0500"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+      "link": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+      "summary": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
+      "published": "Wed, 16 Dec 2026 22:30:49 +0000"
+    },
+    {
+      "source": "MITTechReview",
+      "title": "Introducing AI @ Work",
+      "link": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+      "summary": "For more than 125 years, we\u2019ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having&#8230;",
+      "published": "Wed, 16 Dec 2026 10:00:00 +0000"
+    },
+    {
+      "source": "SeekingAlpha",
+      "title": "Blue Ant Media Corporation (BAMI:CA) Discusses Business Overview and Growth Path Transcript",
+      "link": "https://seekingalpha.com/article/4978424-blue-ant-media-corporation-bami-ca-discusses-business-overview-and-growth-path-transcript?source=feed_all_articles",
+      "summary": "",
+      "published": "Wed, 16 Dec 2026 20:19:53 -0500"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Moonshots, money, and the minds behind Silicon Valley\u2019s biggest bets: StrictlyVC at Google X",
+      "link": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
+      "summary": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027.",
+      "published": "Wed, 16 Dec 2026 21:51:20 +0000"
+    },
+    {
+      "source": "MITTechReview",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "summary": "Today\u2019s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot\u2019s own body. To understand why, look at&#8230;",
+      "published": "Tue, 15 Dec 2026 08:24:23 +0000"
+    },
+    {
+      "source": "SeekingAlpha",
+      "title": "Retail Sales Flat In November",
+      "link": "https://seekingalpha.com/article/4978464-retail-sales-flat-in-november?source=feed_all_articles",
+      "summary": "",
+      "published": "Wed, 16 Dec 2026 20:00:00 -0500"
+    }
+  ]
+}
