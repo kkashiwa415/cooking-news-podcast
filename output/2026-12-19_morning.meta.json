@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-19",
+  "edition": "morning",
+  "generated_at": "2026-12-19T01:03:17.242967+00:00",
+  "model": "claude-haiku-4-5-20251001",
+  "articles": [
+    {
+      "source": "TechCrunch",
+      "title": "a16z star Martin Casado on why we shouldn\u2019t fear an AI security apocalypse",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "published": "Fri, 18 Dec 2026 23:43:27 +0000"
+    },
+    {
+      "source": "MITTechReview",
+      "title": "The Download: Changing Hollywood\u2019s longevity narrative",
+      "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths&#8230;",
+      "published": "Fri, 18 Dec 2026 13:10:00 +0000"
+    },
+    {
+      "source": "SeekingAlpha",
+      "title": "RWS Holdings plc (RWSPF) Q4 2026 Earnings Call Transcript",
+      "link": "https://seekingalpha.com/article/4979091-rws-holdings-plc-rwspf-q4-2026-earnings-call-transcript?source=feed_all_articles",
+      "summary": "",
+      "published": "Fri, 18 Dec 2026 19:51:11 -0500"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "published": "Fri, 18 Dec 2026 22:19:44 +0000"
+    },
+    {
+      "source": "MITTechReview",
+      "title": "The shocking methane math of the data center boom",
+      "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to&#8230;",
+      "published": "Fri, 18 Dec 2026 10:00:00 +0000"
+    },
+    {
+      "source": "SeekingAlpha",
+      "title": "Sintana Energy Inc. (SEI:CA) Shareholder/Analyst Call Transcript",
+      "link": "https://seekingalpha.com/article/4979081-sintana-energy-inc-sei-ca-shareholder-analyst-call-transcript?source=feed_all_articles",
+      "summary": "",
+      "published": "Fri, 18 Dec 2026 19:31:11 -0500"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "TechCrunch\u2019s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+      "link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+      "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
+      "published": "Fri, 18 Dec 2026 19:29:10 +0000"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a \u2018security concern\u2019",
+      "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+      "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
+      "published": "Fri, 18 Dec 2026 17:04:15 +0000"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "published": "Fri, 18 Dec 2026 16:00:00 +0000"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win \u2014 the real-time AI model it said was coming.",
+      "published": "Fri, 18 Dec 2026 01:32:25 +0000"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "India\u2019s deep tech ambitions collide with its VCs\u2019 risk appetite",
+      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "published": "Fri, 18 Dec 2026 01:02:00 +0000"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+      "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
+      "published": "Thu, 17 Dec 2026 22:55:45 +0000"
+    }
+  ]
+}
