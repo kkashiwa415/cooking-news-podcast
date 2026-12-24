@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-24",
+  "edition": "morning",
+  "generated_at": "2026-12-24T02:16:59.502477+00:00",
+  "model": "claude-haiku-4-5-20251001",
+  "articles": [
+    {
+      "source": "TechCrunch",
+      "title": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019",
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "published": "Wed, 23 Dec 2026 22:19:38 +0000"
+    },
+    {
+      "source": "MITTechReview",
+      "title": "The problem with crop-based jet fuel",
+      "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+      "summary": "Jet fuel prices have basically doubled over the past year. Wouldn\u2019t it be great if we could just \u2026 grow more fuel to power our planes?&#160; That\u2019s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they\u2019re&#8230;",
+      "published": "Wed, 23 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "source": "SeekingAlpha",
+      "title": "Boston Scientific: Looking Beyond The 2027 Earnings Trough",
+      "link": "https://seekingalpha.com/article/4980062-boston-scientific-looking-beyond-the-2027-earnings-trough?source=feed_all_articles",
+      "summary": "",
+      "published": "Wed, 23 Dec 2026 20:34:34 -0500"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "published": "Wed, 23 Dec 2026 18:51:10 +0000"
+    },
+    {
+      "source": "MITTechReview",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don\u2019t see it.",
+      "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "summary": "After his son\u2019s death, Armando Ram\u00edrez received a call from the San Diego County Medical Examiner\u2019s Office. The investigator on the phone walked Ram\u00edrez through the results of the autopsy.&#160; Ram\u00edrez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the&#8230;",
+      "published": "Wed, 23 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "source": "SeekingAlpha",
+      "title": "Fidelity Real Estate Investment Portfolio Q3 2026 Commentary",
+      "link": "https://seekingalpha.com/article/4980069-fidelity-real-estate-investment-portfolio-q3-2026-commentary?source=feed_all_articles",
+      "summary": "",
+      "published": "Wed, 23 Dec 2026 20:25:00 -0500"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "published": "Wed, 23 Dec 2026 16:43:29 +0000"
+    },
+    {
+      "source": "MITTechReview",
+      "title": "This astrophysicist\u2019s techniques could reveal the very first stars",
+      "link": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+      "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. \u201cI was very scared,\u201d he says. \u201cI didn\u2019t know anyone.\u201d&#160; But it was here\u2014as a postdoctoral&#8230;",
+      "published": "Wed, 23 Dec 2026 10:00:00 +0000"
+    },
+    {
+      "source": "SeekingAlpha",
+      "title": "Franklin Growth Opportunities Fund Q3 2026 Commentary",
+      "link": "https://seekingalpha.com/article/4980067-franklin-growth-opportunities-fund-q3-2026-commentary?source=feed_all_articles",
+      "summary": "",
+      "published": "Wed, 23 Dec 2026 20:15:00 -0500"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Friend\u2019s AI pendant now does errands \u2014\u00a0for a whopping $999 a month",
+      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "published": "Tue, 22 Dec 2026 21:13:30 +0000"
+    },
+    {
+      "source": "MITTechReview",
+      "title": "AI in science: 5 existential questions, answered",
+      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated&#8230;",
+      "published": "Tue, 22 Dec 2026 10:00:00 +0000"
+    },
+    {
+      "source": "SeekingAlpha",
+      "title": "Lord Abbett Intermediate Tax Free Fund Q3 2026 Commentary",
+      "link": "https://seekingalpha.com/article/4980065-lord-abbett-intermediate-tax-free-fund-q3-2026-commentary?source=feed_all_articles",
+      "summary": "",
+      "published": "Wed, 23 Dec 2026 20:05:00 -0500"
+    }
+  ]
+}
