@@ -1,0 +1,69 @@
+European startups just had their best year on record—and it wasn't even close.
+
+Fifty-seven new unicorns were born across Europe in twenty twenty-six. That's more than one a week. We're talking about companies that've hit that magic one billion dollar valuation mark, and the sheer volume this year tells you something pretty important about where venture capital is flowing and what investors are betting on going forward.
+
+Here's the thing about European startups—for years, the narrative was that they couldn't scale like American companies could. VCs were skeptical about liquidity, about exit opportunities, about the regulatory environment. But twenty twenty-six just shattered that story. These fifty-seven unicorns represent everything from AI-powered enterprise software to deep tech, fintech, and consumer platforms. The geographic spread matters too. It's not just London and Berlin anymore. You're seeing these companies emerge from Paris, Amsterdam, Stockholm, Madrid. The entrepreneurial energy is genuinely distributed across the continent now.
+
+What's driving this? Partly, it's that European founders have gotten smarter about what global markets want. They're not trying to build local champions anymore—they're going after international scale from day one. And investors have finally caught up to the reality that European teams can compete with anyone. Add in the fact that talent is abundant, costs are still lower than Silicon Valley in many places, and you've got fertile ground for building valuable companies.
+
+Who benefits? Obviously the founders and early investors who backed these companies. But it's bigger than that. It's the entire European tech ecosystem. When you're producing unicorns at this rate, it creates a talent flywheel. The best engineers and product people want to work at these hot companies. Second-time founders have capital and credibility to raise their next round. Universities and governments take tech entrepreneurship more seriously. It becomes self-reinforcing.
+
+Why does this matter to you? Because it signals a real shift in global capital allocation. If you're thinking about where innovation is happening, where the next generation of significant companies will come from, Europe's on that list now in a way it genuinely wasn't five years ago. It also means more competition for American startups in some markets, and more options for customers globally. The unicorn rush is healthy for markets.
+
+What to watch for next year—will this pace hold? The easy argument is that valuations are getting stretched and some of these companies will struggle to live up to their valuations. But the harder question is whether Europe's startup ecosystem has actually turned a corner structurally, or if this was a one-year anomaly. I'd watch for the quality of exits in twenty twenty-seven. IPOs and acquisitions at these valuation levels will tell us whether these companies were truly worth it.
+
+In other news, scientists have finally figured out how to track the secret lives of insects, and it's changing what we know about animal migration and behavior.
+
+An entomologist at the University of Florida was recently able to watch a single monarch butterfly's journey in real time using tiny GPS trackers. On his phone, he could see small blue dots marking the butterfly's position as it traveled north from central Florida. The dots appeared near Gainesville, then Atlanta, then eastern Tennessee, and finally southeastern Ohio. What used to be impossible to observe—the actual day-by-day, location-by-location journey of an individual insect—is now visible on a smartphone screen.
+
+The trackers being used are extremely small, light enough that they don't impede the insect's natural behavior. This is the breakthrough. Previous tracking technology was too heavy for most insects to carry without it affecting their movement patterns or flight capabilities. These new devices are so minimal that researchers can finally study migration patterns, feeding behavior, and habitat preferences without introducing a confounding variable into their data.
+
+Who's affected? Obviously entomologists and wildlife researchers. But also conservation efforts more broadly. If you understand exactly where monarch butterflies are stopping, what plants they're using, what threats they're facing at each stage of migration, you can protect those specific corridors and resources. That's not academic—monarch populations have declined dramatically over the past couple decades, and understanding their real-world behavior is crucial to recovery efforts.
+
+This matters because it represents a new frontier in biological research. We've been studying animals for centuries, but mostly in controlled environments or through incomplete data. Now we're getting a documentary-like view of what animals actually do when we're not watching. That changes everything—from understanding how climate change affects migration timing to seeing which species are adapting fastest to new environmental pressures.
+
+The outlook is genuinely exciting. As tracking technology gets even smaller and cheaper, we'll likely see these devices applied to hundreds of species. Imagine understanding the migration patterns of whales, the territorial movements of large predators, the connectivity between different ecosystems. That's the vision here. And it's going to generate enormous amounts of data for researchers to analyze.
+
+Turning to the markets, there's some important analysis about semiconductor pricing that investors should be paying attention to.
+
+Micron Technology's been making aggressive claims about where memory chip prices are headed over the next year. The company's projections have been pretty bullish, suggesting we'll see significant price stability or even strength. But financial analysts are pumping the brakes on those claims. The argument is straightforward—Micron's pricing projections assume certain demand scenarios and supply constraints that may not actually materialize. The reality of chip markets is that they're far more volatile and unpredictable than any single company's forecast would suggest.
+
+Here's the context. The memory chip industry has cycled between boom and bust for decades. Manufacturers are notoriously optimistic at the top of the cycle and shocked when prices collapse. Micron's projections for next year need to be viewed through that historical lens. They're the company selling the product, so there's an inherent bias toward optimism. The question investors should be asking is whether the underlying demand drivers—data centers, artificial intelligence, consumer electronics—will actually support the prices Micron is forecasting.
+
+Who cares about this? Anyone invested in semiconductor companies, obviously. But also investors in technology hardware more broadly, since chip costs flow directly into the final prices of everything from servers to laptops. It matters for people who care about whether AI infrastructure buildout is economically sustainable at current price levels.
+
+The bigger picture here is that Micron's forecasts have been wrong before. The chip industry tends to overshoot on both the upside and downside. Pricing projections made in December often look quaint by March. That doesn't mean Micron's wrong this time around—but it means you should probably discount their projections somewhat and look for independent analysis and customer commentary to validate their claims.
+
+What to watch for—chip pricing data throughout the first quarter of next year will be your reality check. If spot prices for memory chips start trending against Micron's projections, that's a signal that the market's not quite as tight as they're suggesting. Earnings reports will also matter as companies report actual memory chip pricing and demand trends.
+
+In other investment news, Power Solutions International is seeing margin recovery that's caught analysts' attention in a meaningful way.
+
+The company manufactures power generation equipment, and after a period where margins were compressed—likely due to supply chain pressures, raw material costs, and competitive pricing dynamics—they're starting to see those margins expand again. For the investment community, this is a significant inflection point. One analyst who'd been skeptical on the stock recently upgraded their rating specifically because of this margin recovery, signaling that the worst may be behind the company.
+
+What's happening is that Power Solutions is finally able to pass higher costs through to customers or is finding efficiencies in their manufacturing process. Either way, the bottom line is improving. This matters for the stock because it means the company's going to be more profitable going forward, which improves returns for shareholders. It also signals that the company has pricing power and operational competence—both things investors want to see.
+
+Who's affected? Shareholders clearly benefit from better margins. But also customers down the line—when companies have healthy margins, they can invest in R and D, improve product quality, and serve customers better over the long term. For the broader industrial economy, this is a positive sign that companies are getting past some of the supply chain and cost headwinds that plagued the previous few years.
+
+The outlook for Power Solutions looks better than it did six months ago. The upgrade is a signal that the worst of the margin compression is probably over. Watch to see if this trajectory continues through the next earnings cycle. If margins keep expanding, the stock likely has room to run.
+
+Now to the investment funds that are reporting their third quarter performance and outlook.
+
+The Lazard U.S. High Yield Portfolio had a solid quarter. High yield bonds—sometimes called junk bonds—have been in a bit of a sweet spot lately. Interest rates have stabilized, default rates remain manageable, and there's enough yield to attract investors who are hunting for returns above what Treasury bonds or investment-grade corporate debt can offer. The portfolio's managers are navigating a market where credit quality matters more than ever. Defaults aren't rampant, but they're not zero either, so careful stock picking and credit analysis are essential.
+
+The key insight from their commentary is that the high yield market is bifurcated. High quality junk bonds—companies with strong fundamentals but higher leverage—are doing well. Lower quality names are struggling more. For investors, this means that if you're going to allocate capital to high yield, you need a manager who can distinguish between these categories.
+
+BNY Mellon's Short Term Municipal Bond Fund is also navigating an interesting landscape. Municipal bonds have benefited from relatively stable tax revenues and limited defaults in the recent environment. Short-term munis specifically are attractive because they offer yield without the duration risk you get from longer bonds. As interest rates do whatever they're going to do, holding short-term bonds gives you more flexibility and less price volatility.
+
+What matters about their commentary is the focus on credit selection. Not all municipalities are equally sound fiscally. Some have strong balance sheets and diversified revenue streams. Others are more exposed to economic cycles or population decline. The fund managers are being selective about which issuers they're buying, which is exactly what you want to see.
+
+The Voya MidCap Opportunities Fund is focused on mid-sized companies—not the mega-cap giants, not the tiny speculative plays, but the companies in that sweet spot where there's real opportunity for growth. The midcap space has historically been less efficient than mega-caps, meaning there's more opportunity for active managers to find overlooked value. Their third quarter commentary likely focuses on which sectors and businesses they're finding attractive and what they see as headwinds or opportunities going forward.
+
+For investors, midcap funds are interesting because they offer exposure to companies that are still growing but are established enough to have real revenue and profitability. These aren't turnarounds or moonshots. They're mature enough to understand their business but small enough that intelligent capital allocation and execution can drive outsized returns.
+
+Finally, the Calamos Global Dynamic Income Fund is focused on generating income across a global portfolio. In a world where yields have compressed over the past decade or so and investors are increasingly desperate for cash flow, global income strategies have become more important. The fund likely holds a mix of equities with strong dividends, preferred shares, and potentially some fixed income, all with a focus on producing income that can compete with bond yields.
+
+What's important from their commentary is understanding how they're thinking about global markets and currency risk. When you're investing globally for income, you're exposed to both company-specific risks and country risks. You're also exposed to currency fluctuations, which can either enhance or diminish your returns depending on how the dollar moves.
+
+All of these funds—the high yield, the munis, the midcap, the global income—are reporting on a market that's in transition. We're past the most acute rate-hiking concerns, but we're not necessarily in a stable, predictable environment either. These fund managers are all trying to navigate that reality and position their portfolios accordingly. The common thread is that credit selection and security selection matter more than simply having broad exposure. The days of everything going up together are over. Now you need to know what you're buying.
+
+That's your business briefing for Saturday morning. We'll be back with more tomorrow.

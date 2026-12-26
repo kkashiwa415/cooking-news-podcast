@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-24T16:14:05Z",
+  "updated": "2026-12-26T02:05:42Z",
   "episodes": [
+    {
+      "date": "2026-12-26",
+      "edition": "morning",
+      "file": "audio/2026-12-26_morning.mp3",
+      "duration_sec": 821
+    },
     {
       "date": "2026-12-24",
       "edition": "evening",
