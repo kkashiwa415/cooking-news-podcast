@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-28",
+  "edition": "morning",
+  "generated_at": "2026-12-28T01:58:45.601902+00:00",
+  "model": "claude-haiku-4-5-20251001",
+  "articles": [
+    {
+      "source": "TechCrunch",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan \u2018inevitable\u2019",
+      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls \u201ccould end up, literally, in World War III.\"",
+      "published": "Sun, 27 Dec 2026 22:15:00 +0000"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Tired of doomscrolling? Try these apps instead",
+      "link": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+      "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that\u2019s engaging and productive.",
+      "published": "Sun, 27 Dec 2026 22:00:00 +0000"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Elizabeth Holmes has a new legal team",
+      "link": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+      "summary": "Elizabeth Holmes\u2019 longtime law firm says it's withdrawing as the Theranos founder\u2019s legal counsel.",
+      "published": "Sun, 27 Dec 2026 20:46:37 +0000"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "published": "Sun, 27 Dec 2026 19:32:22 +0000"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Vodafone says cyberattack affected \u2018limited information about some customers\u2019",
+      "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+      "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised \u201climited information about some customers.\"",
+      "published": "Sun, 27 Dec 2026 17:18:49 +0000"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China\u2019s payment sector and a string of data breaches puts millions of people\u2019s personal information at risk across the region.",
+      "published": "Sun, 27 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+      "link": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+      "summary": "Every year, TechCrunch\u2019s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "published": "Sun, 27 Dec 2026 16:00:00 +0000"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+      "link": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+      "summary": "Every year, TechCrunch\u2019s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "published": "Sun, 27 Dec 2026 15:00:00 +0000"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "published": "Sat, 26 Dec 2026 21:30:32 +0000"
+    },
+    {
+      "source": "TechCrunch",
+      "title": "It\u2019s a tough time for influencers",
+      "link": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+      "summary": "There\u2019s been a sharp downturn in the financial prospects for most influencers.",
+      "published": "Sat, 26 Dec 2026 20:56:38 +0000"
+    }
+  ]
+}
